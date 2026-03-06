@@ -1,0 +1,7 @@
+OS: Windows-10-10.0.26100-SP0 10.0.26100
+Python: 3.8.8
+Stable-Baselines3: 1.6.0
+PyTorch: 2.4.1+cu121
+GPU Enabled: True
+Numpy: 1.24.4
+Gym: 0.21.0

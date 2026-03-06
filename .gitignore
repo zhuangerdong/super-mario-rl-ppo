@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Logs
+monitor_log_final/
+tensorboard_log_final/
+logs/
+*.log
+
+# Models (Optional: un-comment if you don't want to commit large model files)
+# *.zip
+# *.pkl
+# mario_robust_model/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store

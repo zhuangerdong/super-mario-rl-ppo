@@ -1,0 +1,7 @@
+gym==0.21.0
+stable-baselines3[extra]
+gym-super-mario-bros
+nes-py
+numpy
+tensorboard
+opencv-python
